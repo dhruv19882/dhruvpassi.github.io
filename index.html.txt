@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dhruv Passi | Finance Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Dhruv Passi</h1>
+<p>Finance & Data Analytics Student | CMA Aspirant</p>
+
+<hr>
+
+<h2>About Me</h2>
+<p>
+B.Com final-year student with practical knowledge of Excel,
+financial statements, and accounting fundamentals.
+Currently pursuing US CMA (Part 1).
+</p>
+
+<h2>Skills</h2>
+<ul>
+    <li>Microsoft Excel</li>
+    <li>Financial Statements</li>
+    <li>Accounting Basics</li>
+    <li>Data Analysis (Beginner)</li>
+</ul>
+
+<h2>Projects</h2>
+<p>
+<strong>Financial Statement Preparation</strong><br>
+Prepared Income Statement, Balance Sheet and Cash Flow Statement using Excel.
+</p>
+
+<h2>Education</h2>
+<p>B.Com – Government PG College, Ambala</p>
+<p>US CMA – Part 1 (In Progress)</p>
+
+<h2>Contact</h2>
+<p>Email: yourmail@gmail.com</p>
+
+</body>
+</html>
